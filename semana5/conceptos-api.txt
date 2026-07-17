@@ -1,0 +1,26 @@
+La ruta muestra este mensaje
+
+{
+    "args": {},
+    "data": {
+        "mensaje": "Reporte de prueba enviado por la comunidad"
+    },
+    "files": {},
+    "form": {},
+    "headers": {
+        "host": "postman-echo.com",
+        "x-forwarded-proto": "https",
+        "cache-control": "no-cache",
+        "postman-token": "14703284-4b35-4d80-aa4e-1f0a1de845a5",
+        "accept-encoding": "gzip",
+        "content-length": "61",
+        "content-type": "application/json",
+        "user-agent": "PostmanRuntime/7.54.0",
+        "accept": "*/*"
+    },
+    "json": {
+        "mensaje": "Reporte de prueba enviado por la comunidad"
+    },
+    "url": "https://postman-echo.com/post"
+}
+
